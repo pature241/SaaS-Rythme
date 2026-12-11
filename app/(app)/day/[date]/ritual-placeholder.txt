@@ -1,0 +1,1 @@
+Les rituels sont enregistrés via la table rituals; le déclenchement automatique n'est pas activé dans cette version initiale.
